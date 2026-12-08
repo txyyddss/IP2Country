@@ -64,9 +64,9 @@ The GeoIP workflow runs at 00:00 UTC each day and supports `workflow_dispatch`. 
 <!-- GEOIP-STATISTICS:START -->
 ## Generated data status
 
-Last run: `2026-12-07T06:13:49Z`
+Last run: `2026-12-08T09:51:56Z`
 
-Input rows: **39408778** · Published blocks: **2129986**
+Input rows: **39410606** · Published blocks: **2128923**
 
 ### Source availability
 
@@ -80,12 +80,12 @@ Input rows: **39408778** · Published blocks: **2129986**
 | GeoLite2 via sapics IPv6 | fresh | 0 | 506966 | 0 | 0 | 15594536 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/geolite2-country/geolite2-country-ipv6.csv |
 | GeoLite2 via tdulcet IPv4 | fresh | 574657 | 0 | 0 | 0 | 12034355 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/geolite2-country/ipv4.tsv?inline=false |
 | GeoLite2 via tdulcet IPv6 | fresh | 0 | 507088 | 0 | 0 | 34989072 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/geolite2-country/ipv6.tsv?inline=false |
-| Server-Country via sapics IPv4 | fresh | 412067 | 0 | 0 | 0 | 8984195 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/server-country/server-country-ipv4.csv |
-| Server-Country via sapics IPv6 | fresh | 0 | 527864 | 0 | 1 | 18586699 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/server-country/server-country-ipv6.csv |
-| Geo-Whois-ASN-Country IPv4 | fresh | 411306 | 0 | 0 | 0 | 6123758 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/geo-whois-asn-country/ipv4.tsv?inline=false |
-| Geo-Whois-ASN-Country IPv6 | fresh | 0 | 527366 | 0 | 1 | 21633984 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/geo-whois-asn-country/ipv6.tsv?inline=false |
-| User-Country IPv4 | fresh | 431126 | 0 | 0 | 0 | 9396820 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/user-country/user-country-ipv4.csv |
-| User-Country IPv6 | fresh | 0 | 621157 | 0 | 1 | 19835955 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/user-country/user-country-ipv6.csv |
+| Server-Country via sapics IPv4 | fresh | 412265 | 0 | 0 | 0 | 8987924 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/server-country/server-country-ipv4.csv |
+| Server-Country via sapics IPv6 | fresh | 0 | 527730 | 0 | 1 | 18585686 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/server-country/server-country-ipv6.csv |
+| Geo-Whois-ASN-Country IPv4 | fresh | 412067 | 0 | 0 | 0 | 6134108 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/geo-whois-asn-country/ipv4.tsv?inline=false |
+| Geo-Whois-ASN-Country IPv6 | fresh | 0 | 527864 | 0 | 1 | 21646611 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/geo-whois-asn-country/ipv6.tsv?inline=false |
+| User-Country IPv4 | fresh | 431350 | 0 | 0 | 0 | 9400904 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/user-country/user-country-ipv4.csv |
+| User-Country IPv6 | fresh | 0 | 621023 | 0 | 1 | 19834942 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/user-country/user-country-ipv6.csv |
 | IP to ASN Country IPv4 | fresh | 723572 | 0 | 0 | 1487 | 9631726 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/iptoasn-country/ipv4.tsv?inline=false |
 | IP to ASN Country IPv6 | fresh | 0 | 288172 | 0 | 116 | 8266337 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/iptoasn-country/ipv6.tsv?inline=false |
 | IPtoASN via sapics IPv4 CSV | fresh | 321327 | 0 | 0 | 0 | 7039331 | https://github.com/sapics/ip-location-db/releases/download/latest/iptoasn-country-ipv4.csv |
@@ -98,27 +98,27 @@ Input rows: **39408778** · Published blocks: **2129986**
 | IP2Location IPv6 | fresh | 0 | 1687156 | 0 | 0 | 27157503 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/ip2location-country/ipv6.tsv?inline=false |
 | IP2Location Lite via xream MMDB | fresh | 384815 | 1499498 | 0 | 314195 | 13193749 | https://github.com/xream/geoip/releases/latest/download/ip2location.country.mmdb |
 | IPLocate | fresh | 774177 | 1379333 | 0 | 0 | 17235688 | https://github.com/iplocate/ip-address-databases/raw/refs/heads/main/ip-to-country/ip-to-country.mmdb |
-| IPGeo | fresh | 179600 | 70022 | 0 | 0 | 3415752 | https://github.com/analogic/ipgeo/raw/refs/heads/master/ipgeo-country.mmdb |
-| IPRanges | fresh | 304812 | 361464 | 0 | 8 | 31349276 | https://raw.githubusercontent.com/hexydec/ip-ranges/main/output/countries.json |
-| IPRanges country CSV | fresh | 304812 | 361464 | 0 | 8 | 14478072 | https://raw.githubusercontent.com/hexydec/ip-ranges/main/output/countries.csv |
+| IPGeo | fresh | 179611 | 70024 | 0 | 0 | 3415896 | https://github.com/analogic/ipgeo/raw/refs/heads/master/ipgeo-country.mmdb |
+| IPRanges | fresh | 304813 | 361464 | 0 | 8 | 31349317 | https://raw.githubusercontent.com/hexydec/ip-ranges/main/output/countries.json |
+| IPRanges country CSV | fresh | 304813 | 361464 | 0 | 8 | 14478089 | https://raw.githubusercontent.com/hexydec/ip-ranges/main/output/countries.csv |
 | Clang CN | fresh | 4314 | 1771 | 0 | 0 | 99121 | https://ispip.clang.cn/all_cn_ipv46.txt |
-| CHNRoutes2 | fresh | 3870 | 0 | 0 | 0 | 82341 | https://github.com/misakaio/chnroutes2/raw/refs/heads/master/chnroutes.mmdb |
+| CHNRoutes2 | fresh | 3871 | 0 | 0 | 0 | 82359 | https://github.com/misakaio/chnroutes2/raw/refs/heads/master/chnroutes.mmdb |
 | SYPEX Country | fresh | 327987 | 0 | 0 | 0 | 537802 | https://sypexgeo.net/files/SxGeoCountry.zip |
-| IP66 | fresh | 820492 | 437795 | 0 | 413242 | 18697288 | https://downloads.ip66.dev/db/ip66.mmdb |
-| IANA IP Blocks | fresh | 263005 | 71296 | 0 | 9 | 34683835 | https://raw.githubusercontent.com/HotCakeX/Official-IANA-IP-blocks/refs/heads/main/JSON/global.json |
+| IP66 | fresh | 820831 | 438195 | 0 | 413244 | 18709637 | https://downloads.ip66.dev/db/ip66.mmdb |
+| IANA IP Blocks | fresh | 263011 | 71303 | 0 | 9 | 34685208 | https://raw.githubusercontent.com/HotCakeX/Official-IANA-IP-blocks/refs/heads/main/JSON/global.json |
 | IP-Geolocation-DB | fresh | 923960 | 763194 | 0 | 1370 | 15398223 | https://github.com/HostByBelle/IP-Geolocation-DB/releases/latest/download/cc0-pddl-country-asn-both-variant-1.mmdb |
 | IPAPI.IS IPv4 | fresh | 4957269 | 0 | 0 | 0 | 66550081 | https://ipapi.is/data/geolocationDatabaseIPv4.csv.zip |
 | IPAPI.IS IPv6 | fresh | 0 | 1380534 | 0 | 0 | 11707152 | https://ipapi.is/data/geolocationDatabaseIPv6.csv.zip |
 | IP2Region | fresh | 803015 | 0 | 0 | 0 | 11123858 | https://github.com/adysec/IP_database/raw/refs/heads/main/ip2region/ip2region.xdb |
-| gaoyifan China operator IPv4+IPv6 | fresh | 4146 | 1287 | 0 | 0 | 87285 | https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china46.txt |
+| gaoyifan China operator IPv4+IPv6 | fresh | 4149 | 1288 | 0 | 0 | 87349 | https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china46.txt |
 | Iran CIDRs by parsamoh | fresh | 1751 | 577 | 0 | 0 | 36096 | https://github.com/parsamoh/geoip/releases/latest/download/iran-cidr.txt |
-| GeoLite2 Country via P3TERX | fresh | 575432 | 508193 | 0 | 0 | 3434397 | https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoLite2-Country.mmdb |
+| GeoLite2 Country via P3TERX | fresh | 575444 | 507824 | 0 | 0 | 3432868 | https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoLite2-Country.mmdb |
 
 ### Assignment evidence
 
 | Method | IPv4 blocks | IPv4 addresses | IPv6 blocks | IPv6 addresses |
 |---|---:|---:|---:|---:|
-| geolocation | 626092 | 3702257408 | 1503644 | 293421847207842436812546030166054273024 |
+| geolocation | 625829 | 3702257408 | 1502844 | 293421847207842436812546030166054273024 |
 | fallback | 0 | 0 | 246 | 42535295865116098988655467213201866752 |
 | manual | 4 | 1024 | 0 | 0 |
 
@@ -138,7 +138,7 @@ Confidence measures agreement among participating provider groups, not measured 
 | Country | IPv4 blocks | IPv4 /24 units | IPv6 blocks | IPv6 /64 units | Average confidence |
 |---|---:|---:|---:|---:|---:|
 | AD | 224 | 305 | 201 | 43717775431 | 92.99% |
-| AE | 2979 | 25648 | 2242 | 12826494683786 | 90.70% |
+| AE | 2979 | 25649 | 2242 | 12826494683786 | 90.70% |
 | AF | 228 | 880 | 498 | 121026165100 | 97.46% |
 | AG | 187 | 317 | 196 | 40395588664 | 65.28% |
 | AI | 49 | 46 | 106 | 5581325366 | 81.54% |
@@ -146,9 +146,9 @@ Confidence measures agreement among participating provider groups, not measured 
 | AM | 424 | 2402 | 535 | 1345153231055 | 95.01% |
 | AO | 593 | 5125 | 216 | 147721701464 | 98.63% |
 | AQ | 67 | 8 | 350 | 471140923 | 40.76% |
-| AR | 3785 | 77039 | 2159 | 23588075320710 | 98.95% |
+| AR | 3784 | 77038 | 2159 | 23588075320710 | 98.95% |
 | AS | 48 | 29 | 337 | 8992736450 | 97.61% |
-| AT | 4788 | 45176 | 4406 | 10545310703939 | 97.44% |
+| AT | 4786 | 45175 | 4392 | 10545310703909 | 97.44% |
 | AU | 13458 | 220450 | 71556 | 2314324964532837049 | 100.00% |
 | AW | 49 | 449 | 103 | 11540907059 | 92.93% |
 | AX | 87 | 105 | 617 | 73832748876 | 73.78% |
@@ -156,7 +156,7 @@ Confidence measures agreement among participating provider groups, not measured 
 | BA | 329 | 3261 | 235 | 829538944427 | 95.31% |
 | BB | 192 | 508 | 103 | 69402052142 | 99.70% |
 | BD | 2693 | 8307 | 2230 | 3591833828399 | 96.42% |
-| BE | 9706 | 59454 | 2903 | 35229363719068 | 60.30% |
+| BE | 9703 | 59454 | 2902 | 35229363653532 | 60.30% |
 | BF | 134 | 1383 | 159 | 91017026357 | 99.58% |
 | BG | 2381 | 16676 | 1460 | 5120623879930 | 96.28% |
 | BH | 318 | 4985 | 268 | 406350037968 | 97.62% |
@@ -167,25 +167,25 @@ Confidence measures agreement among participating provider groups, not measured 
 | BN | 114 | 877 | 246 | 26340306997 | 98.82% |
 | BO | 322 | 4744 | 246 | 168208250985 | 98.09% |
 | BQ | 44 | 103 | 80 | 21835826225 | 91.24% |
-| BR | 11518 | 333901 | 14695 | 37198410842233 | 99.40% |
+| BR | 11507 | 333900 | 14673 | 37194115874847 | 99.41% |
 | BS | 141 | 633 | 186 | 18003039830 | 84.08% |
 | BT | 125 | 226 | 159 | 60868342351 | 99.43% |
 | BV | 0 | 0 | 12 | 18087941 | 34.37% |
 | BW | 203 | 721 | 136 | 83198640433 | 97.51% |
 | BY | 395 | 7409 | 429 | 700149086504 | 99.49% |
 | BZ | 231 | 467 | 172 | 188743780170 | 89.60% |
-| CA | 20388 | 284048 | 17739 | 6436080904788 | 95.82% |
+| CA | 20390 | 284048 | 17788 | 6436097681982 | 95.82% |
 | CC | 13 | 0 | 57 | 762397717 | 41.79% |
 | CD | 262 | 943 | 207 | 151641196373 | 99.65% |
 | CF | 55 | 40 | 103 | 1039826985 | 59.80% |
 | CG | 87 | 583 | 125 | 37078802479 | 97.01% |
-| CH | 7210 | 98955 | 55915 | 15878800132032466131 | 99.98% |
+| CH | 7209 | 98955 | 55907 | 15878800136327437267 | 99.98% |
 | CI | 349 | 6839 | 184 | 195011685176 | 98.94% |
 | CK | 42 | 41 | 92 | 8969077807 | 97.71% |
-| CL | 2071 | 41370 | 4623 | 1415473241369 | 96.80% |
+| CL | 2071 | 41370 | 4617 | 1415473241341 | 96.80% |
 | CM | 198 | 2426 | 176 | 68141414989 | 97.96% |
-| CN | 7054 | 1348011 | 13640 | 294836280608063 | 99.94% |
-| CO | 3183 | 70378 | 1867 | 2011936584672 | 98.00% |
+| CN | 7034 | 1348028 | 13640 | 294836280608063 | 99.94% |
+| CO | 3183 | 70379 | 1867 | 2011936584672 | 98.00% |
 | CR | 601 | 9165 | 448 | 461422843488 | 97.39% |
 | CU | 71 | 1018 | 134 | 26462830904 | 99.13% |
 | CV | 84 | 241 | 144 | 13905708079 | 96.33% |
@@ -193,27 +193,27 @@ Confidence measures agreement among participating provider groups, not measured 
 | CX | 13 | 0 | 84 | 494797859 | 42.83% |
 | CY | 688 | 4139 | 706 | 6040593377669 | 95.37% |
 | CZ | 3923 | 33851 | 6899 | 13263189571884 | 97.77% |
-| DE | 43047 | 551679 | 83472 | 115314636856357 | 96.29% |
+| DE | 43037 | 551807 | 83326 | 115314633837578 | 96.29% |
 | DJ | 71 | 286 | 134 | 9781855280 | 94.19% |
-| DK | 3759 | 50134 | 2027 | 9675359422072 | 92.85% |
+| DK | 3761 | 50134 | 2027 | 9675359422072 | 92.82% |
 | DM | 71 | 71 | 122 | 44403934765 | 73.08% |
 | DO | 735 | 8175 | 646 | 941410407335 | 99.12% |
 | DZ | 227 | 18716 | 258 | 48413002414 | 92.88% |
 | EC | 1099 | 11307 | 658 | 1171363499401 | 98.85% |
-| EE | 1323 | 6542 | 1567 | 2839569327839 | 94.64% |
+| EE | 1322 | 6542 | 1567 | 2839569327839 | 94.64% |
 | EG | 822 | 94830 | 302 | 17726704990360 | 100.00% |
 | EH | 11 | 0 | 61 | 413942807 | 45.22% |
 | ER | 48 | 29 | 105 | 1106809898 | 57.22% |
-| ES | 11805 | 139651 | 5180 | 26168707617492 | 97.32% |
+| ES | 11798 | 139650 | 5177 | 26168707617494 | 97.32% |
 | ET | 107 | 1485 | 146 | 1117487176247 | 99.97% |
-| FI | 4246 | 58971 | 36860 | 6806462641423 | 97.48% |
+| FI | 4245 | 58970 | 36615 | 6806463673587 | 97.48% |
 | FJ | 115 | 590 | 131 | 43387275052 | 99.47% |
 | FK | 46 | 26 | 91 | 547308583 | 44.95% |
 | FM | 54 | 48 | 117 | 8972878907 | 78.55% |
 | FO | 53 | 182 | 98 | 108206572843 | 99.57% |
-| FR | 30937 | 325550 | 10198 | 67831766647959 | 98.37% |
+| FR | 30936 | 325549 | 10198 | 67831766647959 | 98.37% |
 | GA | 93 | 1557 | 114 | 35735770406 | 94.33% |
-| GB | 44481 | 498670 | 50201 | 106178371187461 | 92.70% |
+| GB | 44471 | 498667 | 50045 | 106178337961571 | 92.70% |
 | GD | 100 | 128 | 112 | 82707891755 | 96.94% |
 | GE | 500 | 5135 | 363 | 1831730841720 | 96.17% |
 | GF | 320 | 281 | 87 | 23234490407 | 96.80% |
@@ -231,26 +231,26 @@ Confidence measures agreement among participating provider groups, not measured 
 | GU | 106 | 1007 | 136 | 34932548808 | 99.27% |
 | GW | 61 | 42 | 105 | 9276658733 | 97.14% |
 | GY | 60 | 288 | 116 | 30668244012 | 99.11% |
-| HK | 13367 | 96496 | 7928 | 5176162817346 | 85.96% |
+| HK | 13333 | 96463 | 7910 | 5176162817276 | 85.96% |
 | HM | 1 | 2 | 4 | 33619969 | 46.65% |
 | HN | 839 | 1995 | 262 | 400671132858 | 94.22% |
 | HR | 860 | 9685 | 470 | 1595450669302 | 96.30% |
 | HT | 74 | 626 | 144 | 26475120191 | 93.33% |
 | HU | 2055 | 23369 | 1424 | 3208621430276 | 98.67% |
 | ID | 6896 | 79280 | 5423 | 3839642089996 | 98.02% |
-| IE | 8073 | 70253 | 8712 | 5025108553318 | 88.46% |
-| IL | 2512 | 36373 | 1919 | 4299787886731 | 97.81% |
+| IE | 8063 | 70251 | 8684 | 5025108553245 | 88.46% |
+| IL | 2502 | 36376 | 1924 | 4299789918347 | 97.81% |
 | IM | 404 | 478 | 215 | 361474827326 | 96.15% |
-| IN | 13481 | 197573 | 9939 | 29213522266103 | 97.75% |
+| IN | 13477 | 197572 | 9928 | 29213521233864 | 97.75% |
 | IO | 52 | 16 | 85 | 4436984871 | 98.59% |
 | IQ | 643 | 3347 | 898 | 3552989055297 | 96.20% |
 | IR | 1972 | 42744 | 2259 | 16992298601379 | 98.43% |
 | IS | 340 | 3639 | 500 | 1563006027736 | 97.32% |
-| IT | 10409 | 227335 | 7006 | 47084284047170 | 98.98% |
+| IT | 10411 | 227337 | 7004 | 47084284047170 | 98.98% |
 | JE | 181 | 638 | 142 | 219622917425 | 95.78% |
 | JM | 265 | 1131 | 163 | 1122150090330 | 99.96% |
 | JO | 437 | 2699 | 279 | 1122144176991 | 97.89% |
-| JP | 12592 | 782344 | 8771 | 53230492332352 | 88.27% |
+| JP | 12583 | 782343 | 8770 | 53230492266816 | 88.27% |
 | KE | 1134 | 25158 | 717 | 709450088771 | 98.80% |
 | KG | 248 | 1193 | 231 | 529198417511 | 99.38% |
 | KH | 548 | 2007 | 324 | 430684383331 | 81.18% |
@@ -258,7 +258,7 @@ Confidence measures agreement among participating provider groups, not measured 
 | KM | 68 | 52 | 91 | 9326833701 | 96.83% |
 | KN | 88 | 101 | 113 | 35831891255 | 56.74% |
 | KP | 9 | 11 | 422 | 408420669 | 56.20% |
-| KR | 4024 | 454521 | 2557 | 22755443494957 | 99.81% |
+| KR | 4023 | 454520 | 2550 | 22755443429394 | 99.81% |
 | KW | 432 | 7576 | 231 | 873470188103 | 99.93% |
 | KY | 118 | 449 | 116 | 17865983281 | 99.07% |
 | KZ | 1387 | 14018 | 1201 | 3227797809438 | 86.03% |
@@ -269,9 +269,9 @@ Confidence measures agreement among participating provider groups, not measured 
 | LK | 259 | 2329 | 1852 | 77050443642 | 96.75% |
 | LR | 88 | 443 | 117 | 27215189293 | 97.78% |
 | LS | 75 | 507 | 102 | 26876280873 | 98.04% |
-| LT | 1565 | 11885 | 2553 | 4229907988757 | 84.82% |
+| LT | 1564 | 11885 | 2553 | 4229907988757 | 84.82% |
 | LU | 1577 | 6721 | 777 | 2231575235738 | 96.59% |
-| LV | 1285 | 8189 | 844 | 3240347017278 | 65.62% |
+| LV | 1285 | 8189 | 843 | 3240346951742 | 65.62% |
 | LY | 152 | 1924 | 117 | 99554018877 | 89.62% |
 | MA | 361 | 48139 | 281 | 1170821764261 | 99.79% |
 | MC | 291 | 285 | 125 | 146465967663 | 98.91% |
@@ -280,10 +280,10 @@ Confidence measures agreement among participating provider groups, not measured 
 | MF | 97 | 107 | 91 | 5444289579 | 92.54% |
 | MG | 88 | 2308 | 128 | 22902261812 | 97.43% |
 | MH | 53 | 104 | 87 | 4811485225 | 95.14% |
-| MK | 267 | 2798 | 193 | 1138608942934 | 97.69% |
+| MK | 266 | 2797 | 193 | 1138608942934 | 97.69% |
 | ML | 81 | 388 | 99 | 22631249454 | 97.59% |
 | MM | 451 | 1156 | 353 | 353161590654 | 97.86% |
-| MN | 237 | 738 | 286 | 133927563368 | 99.23% |
+| MN | 236 | 737 | 286 | 133927563368 | 99.23% |
 | MO | 117 | 1496 | 775 | 39090286927 | 99.19% |
 | MP | 24 | 7 | 86 | 4808060972 | 95.17% |
 | MQ | 280 | 755 | 80 | 104822047777 | 89.69% |
@@ -293,8 +293,8 @@ Confidence measures agreement among participating provider groups, not measured 
 | MU | 1927 | 23762 | 8262 | 4455149287715132 | 100.00% |
 | MV | 115 | 404 | 144 | 17947813941 | 98.27% |
 | MW | 123 | 2199 | 144 | 1241985892401 | 99.86% |
-| MX | 4716 | 122717 | 2223 | 3654947486796 | 96.85% |
-| MY | 2788 | 34797 | 1625 | 911377573279 | 96.16% |
+| MX | 4745 | 122716 | 2222 | 3654947486802 | 96.85% |
+| MY | 2788 | 34805 | 1614 | 911377573245 | 96.16% |
 | MZ | 189 | 1913 | 207 | 69625087550 | 97.39% |
 | NA | 346 | 1861 | 196 | 29158654260 | 99.38% |
 | NC | 84 | 571 | 122 | 47916795190 | 99.48% |
@@ -302,8 +302,8 @@ Confidence measures agreement among participating provider groups, not measured 
 | NF | 36 | 2 | 87 | 378618925 | 58.53% |
 | NG | 1127 | 12918 | 767 | 604679814804 | 98.02% |
 | NI | 170 | 1736 | 133 | 95177491777 | 98.21% |
-| NL | 24252 | 214885 | 422436 | 8406847639516330 | 99.95% |
-| NO | 3716 | 64064 | 2473 | 11041795519333 | 96.87% |
+| NL | 24230 | 214884 | 422306 | 8406847657210963 | 99.95% |
+| NO | 3715 | 64064 | 2473 | 11041795519333 | 96.87% |
 | NP | 459 | 2396 | 359 | 430354437737 | 94.03% |
 | NR | 51 | 53 | 100 | 8970191918 | 88.73% |
 | NU | 35 | 11 | 84 | 4673586216 | 96.76% |
@@ -313,9 +313,9 @@ Confidence measures agreement among participating provider groups, not measured 
 | PE | 1288 | 14777 | 926 | 1085833786482 | 96.40% |
 | PF | 95 | 314 | 158 | 22166586461 | 98.55% |
 | PG | 237 | 348 | 165 | 73489002829 | 91.75% |
-| PH | 2267 | 26797 | 1464 | 1059450595371 | 97.57% |
-| PK | 1412 | 23333 | 775 | 903047693692 | 98.19% |
-| PL | 9038 | 83255 | 5085 | 28651497601564 | 97.11% |
+| PH | 2266 | 26797 | 1464 | 1059450595371 | 97.57% |
+| PK | 1411 | 23335 | 775 | 903047693692 | 98.19% |
+| PL | 9037 | 83255 | 5083 | 28651497601338 | 97.11% |
 | PM | 37 | 25 | 89 | 4673652012 | 96.83% |
 | PN | 12 | 3 | 53 | 509821973 | 54.59% |
 | PR | 722 | 4580 | 395 | 230694490523 | 98.71% |
@@ -325,16 +325,16 @@ Confidence measures agreement among participating provider groups, not measured 
 | PY | 449 | 5091 | 294 | 451690467861 | 97.53% |
 | QA | 520 | 5170 | 370 | 560744626912 | 95.19% |
 | RE | 467 | 2207 | 117 | 95629008535 | 96.43% |
-| RO | 4038 | 28337 | 2043 | 5624698155101 | 95.70% |
+| RO | 4037 | 28337 | 2043 | 5624698155101 | 95.70% |
 | RS | 1094 | 9081 | 1237 | 1887369291166 | 97.23% |
-| RU | 13961 | 181034 | 16379 | 54764694337001 | 91.41% |
+| RU | 13960 | 181034 | 16379 | 54764694337001 | 91.41% |
 | RW | 137 | 1271 | 129 | 1147632910634 | 99.90% |
 | SA | 1691 | 48895 | 881 | 2815371862150 | 96.99% |
 | SB | 60 | 71 | 106 | 17966712103 | 97.99% |
 | SC | 781 | 2534 | 3582 | 3210538240066 | 62.34% |
 | SD | 121 | 7412 | 121 | 69709739828 | 97.38% |
-| SE | 15007 | 123669 | 55328 | 30431648544522 | 79.92% |
-| SG | 10775 | 112459 | 53378 | 133731800714594 | 98.95% |
+| SE | 14995 | 123669 | 55328 | 30431648544522 | 79.92% |
+| SG | 10764 | 112459 | 53366 | 133731800714550 | 98.95% |
 | SH | 14 | 2 | 139 | 561267716 | 54.55% |
 | SI | 1083 | 10303 | 635 | 2083762756942 | 96.13% |
 | SJ | 13 | 2 | 53 | 409093138 | 59.90% |
@@ -361,27 +361,27 @@ Confidence measures agreement among participating provider groups, not measured 
 | TM | 70 | 126 | 114 | 68920296759 | 99.84% |
 | TN | 151 | 30817 | 159 | 112443753532 | 99.74% |
 | TO | 56 | 57 | 94 | 17560186921 | 99.13% |
-| TR | 3728 | 68103 | 3216 | 23453578096748 | 92.72% |
+| TR | 3724 | 68102 | 3214 | 23453578096748 | 92.71% |
 | TT | 160 | 2227 | 169 | 1177297602116 | 70.56% |
 | TV | 49 | 46 | 119 | 12560188455 | 83.45% |
-| TW | 9277 | 160423 | 3455 | 11559827664403 | 98.79% |
+| TW | 9276 | 160421 | 3455 | 11559827664403 | 98.79% |
 | TZ | 365 | 4519 | 252 | 263061043574 | 98.75% |
-| UA | 4903 | 34776 | 3658 | 11656321798838 | 94.03% |
+| UA | 4903 | 34778 | 3640 | 11656321864374 | 94.03% |
 | UG | 265 | 5771 | 288 | 132498822971 | 94.99% |
 | UM | 11 | 2 | 72 | 322585640 | 61.17% |
-| US | 134653 | 5875115 | 410522 | 4835356016912104 | 99.81% |
+| US | 134552 | 5875008 | 410513 | 4835356016846787 | 99.81% |
 | UY | 236 | 10109 | 192 | 177579651139 | 99.81% |
 | UZ | 556 | 1665 | 290 | 1083157142638 | 99.45% |
 | VA | 55 | 55 | 122 | 103329006892 | 99.88% |
 | VC | 77 | 103 | 95 | 69504730150 | 99.66% |
-| VE | 957 | 30440 | 669 | 2274948174272 | 99.52% |
+| VE | 956 | 30439 | 669 | 2274948174272 | 99.52% |
 | VG | 301 | 279 | 319 | 255457027121 | 90.51% |
 | VI | 107 | 549 | 169 | 30619455563 | 96.86% |
 | VN | 2213 | 65536 | 1815 | 1886294727159 | 98.88% |
 | VU | 77 | 88 | 284 | 51953813295 | 82.58% |
 | WF | 26 | 16 | 96 | 9102312490 | 87.99% |
 | WS | 69 | 97 | 100 | 21871997227 | 92.73% |
-| XK | 218 | 621 | 77 | 107511939066 | 67.02% |
+| XK | 217 | 620 | 77 | 107511939066 | 67.02% |
 | YE | 114 | 958 | 132 | 207069656637 | 99.82% |
 | YT | 91 | 45 | 84 | 592588840 | 55.83% |
 | ZA | 5206 | 116798 | 2051 | 41006262970863 | 85.48% |
