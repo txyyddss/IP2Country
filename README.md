@@ -64,9 +64,9 @@ The GeoIP workflow runs at 00:00 UTC each day and supports `workflow_dispatch`. 
 <!-- GEOIP-STATISTICS:START -->
 ## Generated data status
 
-Last run: `2026-12-31T05:05:15Z`
+Last run: `2027-01-01T05:27:31Z`
 
-Input rows: **51594955** · Published blocks: **2208771**
+Input rows: **51628273** · Published blocks: **2208745**
 
 ### Source availability
 
@@ -80,12 +80,12 @@ Input rows: **51594955** · Published blocks: **2208771**
 | GeoLite2 via sapics IPv6 | fresh | 0 | 500460 | 0 | 0 | 15919900 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/geolite2-country/geolite2-country-ipv6.csv |
 | GeoLite2 via tdulcet IPv4 | fresh | 580400 | 0 | 0 | 0 | 12154420 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/geolite2-country/ipv4.tsv?inline=false |
 | GeoLite2 via tdulcet IPv6 | fresh | 0 | 500944 | 0 | 0 | 34565136 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/geolite2-country/ipv6.tsv?inline=false |
-| Server-Country via sapics IPv4 | fresh | 416193 | 0 | 0 | 0 | 9090732 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/server-country/server-country-ipv4.csv |
-| Server-Country via sapics IPv6 | fresh | 0 | 497690 | 0 | 1 | 16410317 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/server-country/server-country-ipv6.csv |
+| Server-Country via sapics IPv4 | fresh | 425702 | 0 | 0 | 0 | 9292190 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/server-country/server-country-ipv4.csv |
+| Server-Country via sapics IPv6 | fresh | 0 | 506716 | 0 | 1 | 16496635 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/server-country/server-country-ipv6.csv |
 | Geo-Whois-ASN-Country IPv4 | fresh | 416193 | 0 | 0 | 0 | 6206194 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/geo-whois-asn-country/ipv4.tsv?inline=false |
 | Geo-Whois-ASN-Country IPv6 | fresh | 0 | 497690 | 0 | 1 | 19348980 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/geo-whois-asn-country/ipv6.tsv?inline=false |
-| User-Country IPv4 | fresh | 435450 | 0 | 0 | 0 | 9506252 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/user-country/user-country-ipv4.csv |
-| User-Country IPv6 | fresh | 0 | 591176 | 0 | 1 | 17666042 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/user-country/user-country-ipv6.csv |
+| User-Country IPv4 | fresh | 444984 | 0 | 0 | 0 | 9708051 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/user-country/user-country-ipv4.csv |
+| User-Country IPv6 | fresh | 0 | 600202 | 0 | 1 | 17752360 | https://raw.githubusercontent.com/sapics/ip-location-db/refs/heads/main/user-country/user-country-ipv6.csv |
 | IP to ASN Country IPv4 | fresh | 727764 | 0 | 0 | 1207 | 9695912 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/iptoasn-country/ipv4.tsv?inline=false |
 | IP to ASN Country IPv6 | fresh | 0 | 294886 | 0 | 109 | 8427511 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/iptoasn-country/ipv6.tsv?inline=false |
 | IPtoASN via sapics IPv4 CSV | fresh | 324531 | 0 | 0 | 0 | 7131731 | https://github.com/sapics/ip-location-db/releases/download/latest/iptoasn-country-ipv4.csv |
@@ -93,32 +93,32 @@ Input rows: **51594955** · Published blocks: **2208771**
 | IPINFO via tdulcet IPv4 | fresh | 1143045 | 0 | 0 | 0 | 14393063 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/ipinfo-country/ipv4.tsv?inline=false |
 | IPINFO via tdulcet IPv6 | fresh | 0 | 2075125 | 0 | 0 | 56703648 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/ipinfo-country/ipv6.tsv?inline=false |
 | IPinfo via xream MMDB | fresh | 955329 | 2063526 | 0 | 17 | 18149674 | https://github.com/xream/geoip/releases/latest/download/ipinfo.country.mmdb |
-| IPINFO Lite CSV | fresh | 1501735 | 2316408 | 0 | 0 | 181950679 | https://github.com/alice39s/ipinfo-csv-lite/releases/latest/download/ipinfo-lite.csv |
+| IPINFO Lite CSV | fresh | 1501938 | 2316761 | 0 | 0 | 181980198 | https://github.com/alice39s/ipinfo-csv-lite/releases/latest/download/ipinfo-lite.csv |
 | IP2Location IPv4 | fresh | 389281 | 0 | 0 | 0 | 6108431 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/ip2location-country/ipv4.tsv?inline=false |
 | IP2Location IPv6 | fresh | 0 | 1693254 | 0 | 0 | 27299712 | https://gitlab.com/tdulcet/ip-geolocation-dbs/-/raw/main/ip2location-country/ipv6.tsv?inline=false |
 | IP2Location Lite via xream MMDB | fresh | 384815 | 1499498 | 0 | 314195 | 13193749 | https://github.com/xream/geoip/releases/latest/download/ip2location.country.mmdb |
 | IPLocate | fresh | 701888 | 1529035 | 0 | 0 | 17854840 | https://github.com/iplocate/ip-address-databases/raw/refs/heads/main/ip-to-country/ip-to-country.mmdb |
-| IPGeo | fresh | 180609 | 70147 | 0 | 0 | 3427062 | https://github.com/analogic/ipgeo/raw/refs/heads/master/ipgeo-country.mmdb |
-| IPRanges | fresh | 306325 | 326343 | 0 | 8 | 29506099 | https://raw.githubusercontent.com/hexydec/ip-ranges/main/output/countries.json |
-| IPRanges country CSV | fresh | 306325 | 326343 | 0 | 8 | 13512769 | https://raw.githubusercontent.com/hexydec/ip-ranges/main/output/countries.csv |
-| Clang CN | fresh | 4294 | 1805 | 0 | 0 | 99390 | https://ispip.clang.cn/all_cn_ipv46.txt |
-| CHNRoutes2 | fresh | 3853 | 0 | 0 | 0 | 82215 | https://github.com/misakaio/chnroutes2/raw/refs/heads/master/chnroutes.mmdb |
-| SYPEX Country | fresh | 328284 | 0 | 0 | 0 | 538155 | https://sypexgeo.net/files/SxGeoCountry.zip |
-| IP66 | fresh | 13544055 | 442200 | 0 | 504145 | 109567792 | https://downloads.ip66.dev/db/ip66.mmdb |
+| IPGeo | fresh | 180613 | 70140 | 0 | 0 | 3427164 | https://github.com/analogic/ipgeo/raw/refs/heads/master/ipgeo-country.mmdb |
+| IPRanges | fresh | 306297 | 326516 | 0 | 8 | 29513672 | https://raw.githubusercontent.com/hexydec/ip-ranges/main/output/countries.json |
+| IPRanges country CSV | fresh | 306297 | 326516 | 0 | 8 | 13516500 | https://raw.githubusercontent.com/hexydec/ip-ranges/main/output/countries.csv |
+| Clang CN | fresh | 4294 | 1812 | 0 | 0 | 99576 | https://ispip.clang.cn/all_cn_ipv46.txt |
+| CHNRoutes2 | fresh | 3853 | 0 | 0 | 0 | 82209 | https://github.com/misakaio/chnroutes2/raw/refs/heads/master/chnroutes.mmdb |
+| SYPEX Country | fresh | 328325 | 0 | 0 | 0 | 538170 | https://sypexgeo.net/files/SxGeoCountry.zip |
+| IP66 | fresh | 13538922 | 442072 | 0 | 505992 | 109539942 | https://downloads.ip66.dev/db/ip66.mmdb |
 | IANA IP Blocks | fresh | 265630 | 71444 | 0 | 9 | 34971846 | https://raw.githubusercontent.com/HotCakeX/Official-IANA-IP-blocks/refs/heads/main/JSON/global.json |
 | IP-Geolocation-DB | fresh | 923960 | 763194 | 0 | 1370 | 15398223 | https://github.com/HostByBelle/IP-Geolocation-DB/releases/latest/download/cc0-pddl-country-asn-both-variant-1.mmdb |
 | IPAPI.IS IPv4 | fresh | 4818080 | 0 | 0 | 0 | 65956683 | https://ipapi.is/data/geolocationDatabaseIPv4.csv.zip |
 | IPAPI.IS IPv6 | fresh | 0 | 1530765 | 0 | 0 | 16476537 | https://ipapi.is/data/geolocationDatabaseIPv6.csv.zip |
 | IP2Region | fresh | 803156 | 0 | 0 | 0 | 11124956 | https://github.com/adysec/IP_database/raw/refs/heads/main/ip2region/ip2region.xdb |
-| gaoyifan China operator IPv4+IPv6 | fresh | 4102 | 1305 | 0 | 0 | 86933 | https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china46.txt |
+| gaoyifan China operator IPv4+IPv6 | fresh | 4102 | 1312 | 0 | 0 | 87038 | https://raw.githubusercontent.com/gaoyifan/china-operator-ip/ip-lists/china46.txt |
 | Iran CIDRs by parsamoh | fresh | 1752 | 578 | 0 | 0 | 36125 | https://github.com/parsamoh/geoip/releases/latest/download/iran-cidr.txt |
-| GeoLite2 Country via P3TERX | fresh | 580733 | 501586 | 0 | 0 | 3419830 | https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoLite2-Country.mmdb |
+| GeoLite2 Country via P3TERX | fresh | 581207 | 501698 | 0 | 0 | 3422340 | https://github.com/P3TERX/GeoLite.mmdb/releases/latest/download/GeoLite2-Country.mmdb |
 
 ### Assignment evidence
 
 | Method | IPv4 blocks | IPv4 addresses | IPv6 blocks | IPv6 addresses |
 |---|---:|---:|---:|---:|
-| geolocation | 621369 | 3702257408 | 1587152 | 293421847207842436812546030166054273024 |
+| geolocation | 621343 | 3702257408 | 1587152 | 293421847207842436812546030166054273024 |
 | fallback | 0 | 0 | 246 | 42535295865116098988655467213201866752 |
 | manual | 4 | 1024 | 0 | 0 |
 
@@ -174,7 +174,7 @@ Confidence measures agreement among participating provider groups, not measured 
 | BW | 168 | 715 | 130 | 82794744113 | 97.76% |
 | BY | 377 | 7397 | 436 | 700051945780 | 99.49% |
 | BZ | 204 | 465 | 167 | 188290207563 | 89.72% |
-| CA | 21601 | 284106 | 13364 | 6515434744928 | 95.62% |
+| CA | 21600 | 284102 | 13364 | 6515434744928 | 95.62% |
 | CC | 13 | 0 | 51 | 443434006 | 41.77% |
 | CD | 253 | 937 | 188 | 150969975124 | 99.83% |
 | CF | 54 | 36 | 97 | 418416683 | 47.89% |
@@ -193,7 +193,7 @@ Confidence measures agreement among participating provider groups, not measured 
 | CX | 13 | 0 | 78 | 444285988 | 41.83% |
 | CY | 734 | 4131 | 666 | 6100634210972 | 94.91% |
 | CZ | 3852 | 33827 | 6866 | 13326915016255 | 97.58% |
-| DE | 38973 | 553676 | 76291 | 115778954171787 | 96.24% |
+| DE | 38974 | 553680 | 76291 | 115778954171787 | 96.24% |
 | DJ | 64 | 281 | 129 | 9428946993 | 95.47% |
 | DK | 4312 | 50380 | 1898 | 8846642778167 | 95.47% |
 | DM | 84 | 64 | 116 | 44084448814 | 73.30% |
@@ -211,7 +211,7 @@ Confidence measures agreement among participating provider groups, not measured 
 | FK | 47 | 26 | 82 | 194266152 | 48.38% |
 | FM | 49 | 42 | 114 | 8653458509 | 81.56% |
 | FO | 55 | 182 | 84 | 107836491052 | 99.76% |
-| FR | 23900 | 325522 | 11655 | 68076625029213 | 98.24% |
+| FR | 23896 | 325522 | 11655 | 68076625029213 | 98.24% |
 | GA | 81 | 1550 | 103 | 35364756775 | 95.06% |
 | GB | 40002 | 496931 | 34972 | 105792378764835 | 94.00% |
 | GD | 113 | 121 | 107 | 82388471340 | 97.15% |
@@ -241,7 +241,7 @@ Confidence measures agreement among participating provider groups, not measured 
 | IE | 7942 | 70192 | 8550 | 4878167667171 | 89.00% |
 | IL | 2485 | 36283 | 1862 | 4295603825354 | 97.79% |
 | IM | 273 | 489 | 226 | 365434243650 | 95.64% |
-| IN | 13897 | 197966 | 15456 | 28979784819600 | 97.88% |
+| IN | 13887 | 197966 | 15456 | 28979784819600 | 97.88% |
 | IO | 35 | 14 | 79 | 4352836650 | 99.56% |
 | IQ | 638 | 3338 | 915 | 3587244135004 | 96.18% |
 | IR | 2006 | 42728 | 1025 | 17026540421697 | 98.40% |
@@ -294,7 +294,7 @@ Confidence measures agreement among participating provider groups, not measured 
 | MV | 110 | 399 | 132 | 17544394809 | 98.89% |
 | MW | 108 | 2192 | 226 | 1241650155059 | 99.87% |
 | MX | 4438 | 122753 | 3002 | 3702896902362 | 96.79% |
-| MY | 3003 | 34911 | 1564 | 911278073282 | 96.32% |
+| MY | 3002 | 34911 | 1564 | 911278073282 | 96.32% |
 | MZ | 173 | 1903 | 139 | 69272047424 | 97.51% |
 | NA | 192 | 1841 | 186 | 28788770870 | 99.92% |
 | NC | 87 | 571 | 119 | 47597962552 | 99.83% |
@@ -302,7 +302,7 @@ Confidence measures agreement among participating provider groups, not measured 
 | NF | 32 | 3 | 82 | 42943535 | 60.93% |
 | NG | 1190 | 12930 | 673 | 604309604172 | 98.19% |
 | NI | 162 | 1729 | 207 | 94841343293 | 98.39% |
-| NL | 23010 | 215075 | 422581 | 8405990844244710 | 99.94% |
+| NL | 23019 | 215075 | 422581 | 8405990844244710 | 99.94% |
 | NO | 3489 | 64061 | 2543 | 11059022723456 | 96.91% |
 | NP | 465 | 2398 | 394 | 430199627621 | 94.17% |
 | NR | 43 | 45 | 95 | 8650771503 | 89.84% |
@@ -334,7 +334,7 @@ Confidence measures agreement among participating provider groups, not measured 
 | SC | 1338 | 4898 | 2092 | 2326151313443 | 64.75% |
 | SD | 113 | 7406 | 112 | 69323145270 | 97.60% |
 | SE | 12289 | 122514 | 56596 | 30519295717737 | 79.92% |
-| SG | 10934 | 84218 | 52555 | 134188776543588 | 98.75% |
+| SG | 10916 | 84218 | 52555 | 134188776543588 | 98.75% |
 | SH | 12 | 2 | 149 | 224147715 | 49.40% |
 | SI | 1137 | 10309 | 726 | 2035320775760 | 96.48% |
 | SJ | 12 | 2 | 44 | 39863314 | 80.98% |
@@ -354,14 +354,14 @@ Confidence measures agreement among participating provider groups, not measured 
 | TD | 80 | 126 | 108 | 13150802479 | 99.06% |
 | TF | 6 | 0 | 41 | 39268354 | 52.13% |
 | TG | 67 | 1398 | 110 | 26120199208 | 99.48% |
-| TH | 2904 | 43350 | 1448 | 595729389359 | 95.94% |
+| TH | 2903 | 43350 | 1448 | 595729389359 | 95.94% |
 | TJ | 162 | 405 | 163 | 640774263615 | 98.39% |
 | TK | 27 | 15 | 88 | 4487070768 | 97.78% |
 | TL | 85 | 116 | 106 | 43283855151 | 96.33% |
 | TM | 63 | 119 | 108 | 68902669368 | 99.86% |
 | TN | 192 | 30817 | 176 | 112324021825 | 99.82% |
 | TO | 58 | 52 | 88 | 17240766250 | 99.88% |
-| TR | 3816 | 68051 | 3058 | 23960082708332 | 92.55% |
+| TR | 3816 | 68050 | 3058 | 23960082708332 | 92.55% |
 | TT | 144 | 2214 | 152 | 1176961436997 | 70.56% |
 | TV | 42 | 40 | 184 | 12240767784 | 84.10% |
 | TW | 9290 | 160046 | 3099 | 11560012379801 | 98.39% |
@@ -369,7 +369,7 @@ Confidence measures agreement among participating provider groups, not measured 
 | UA | 5154 | 34812 | 3180 | 11498991851091 | 94.39% |
 | UG | 1101 | 5769 | 270 | 135753011261 | 94.44% |
 | UM | 11 | 2 | 70 | 54084648 | 67.02% |
-| US | 139114 | 5873754 | 471471 | 4838034201345951 | 99.80% |
+| US | 139113 | 5873755 | 471471 | 4838034201345951 | 99.80% |
 | UY | 318 | 10103 | 188 | 177210359103 | 99.92% |
 | UZ | 534 | 1644 | 271 | 1117365183943 | 97.62% |
 | VA | 65 | 56 | 117 | 103294059822 | 99.89% |
